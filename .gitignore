@@ -1,0 +1,19 @@
+# Local AppKey and any other machine-local override
+wanfang.local.json
+*.local.json
+config.local.json
+
+# Node / tooling
+node_modules/
+.pnpm-store/
+
+# Packed artifacts
+*.tgz
+*.tar.gz
+dist/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

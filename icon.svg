@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Wanfang literature search">
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d7bfd"/>
+      <stop offset="1" stop-color="#1b4fd8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#eef3ff"/>
+  <path d="M14 12h22l10 10v28a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2V14a2 2 0 0 1 2-2z" fill="#ffffff" stroke="url(#page)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M36 12v10h10" fill="none" stroke="url(#page)" stroke-width="2.5" stroke-linejoin="round"/>
+  <g stroke="#8fa9f0" stroke-width="2.6" stroke-linecap="round">
+    <path d="M19 30h16"/>
+    <path d="M19 37h13"/>
+    <path d="M19 44h9"/>
+  </g>
+  <circle cx="44" cy="43" r="8.5" fill="#ffffff" stroke="#1b4fd8" stroke-width="2.6"/>
+  <path d="M50.2 49.2 55 54" stroke="#1b4fd8" stroke-width="3" stroke-linecap="round"/>
+</svg>
